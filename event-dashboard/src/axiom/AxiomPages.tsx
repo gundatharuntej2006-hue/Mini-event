@@ -605,7 +605,6 @@ export function AxiomNightBackdrop() {
 
 export function AxiomLandingPage() {
   const navigate = useNavigate();
-  useEffect(() => { window.location.replace('https://math-collective.onrender.com/app/'); }, []);
   const [skyMode, setSkyMode] = useState<SkyMode>('auto');
   const [clockTick, setClockTick] = useState(0);
   useEffect(() => { const timer = window.setInterval(() => setClockTick((tick) => tick + 1), 30000); return () => window.clearInterval(timer); }, []);
